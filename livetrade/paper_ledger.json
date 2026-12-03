@@ -107,7 +107,7 @@
       "quantity": 0.3940429623110885,
       "entry_price": 1079.72998046875,
       "entry_date": "2026-12-01T11:07:32.253614Z",
-      "high_water_mark": 1079.72998046875,
+      "high_water_mark": 1103.9200439453125,
       "strategy_name": "ema_cross_rsi_atr_regime",
       "strategy_hash": "da16575a5622",
       "strategy_config": {
@@ -307,7 +307,7 @@
       "quantity": 7.50502752348892,
       "entry_price": 56.689998626708984,
       "entry_date": "2026-12-01T11:07:32.253901Z",
-      "high_water_mark": 56.689998626708984,
+      "high_water_mark": 56.807899475097656,
       "strategy_name": "ema_cross_rsi_atr_regime",
       "strategy_hash": "da16575a5622",
       "strategy_config": {
@@ -2653,5 +2653,5 @@
   "peak_equity": 4468.86417420458,
   "halted": false,
   "halt_reason": "",
-  "updated_at": "2026-12-02T17:46:08.218393Z"
+  "updated_at": "2026-12-03T15:27:14.961433Z"
 }
