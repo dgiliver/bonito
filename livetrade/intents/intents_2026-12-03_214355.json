@@ -1,0 +1,26 @@
+[
+  {
+    "symbol": "BE",
+    "side": "buy",
+    "dollar_amount": 425.3,
+    "quantity": null,
+    "reason": "entry rule matched: ema_fast gt ema_slow, close gt ema_slow, rsi_14 lt 68.0",
+    "signal_price": 227.17999267578125,
+    "signal_date": "2026-12-03T05:00:00",
+    "strategy_name": "ema_cross_rsi_atr_regime",
+    "generated_at": "2026-12-03T21:43:55.343839Z",
+    "broker_order_id": null
+  },
+  {
+    "symbol": "AMZN",
+    "side": "buy",
+    "dollar_amount": 425.3,
+    "quantity": null,
+    "reason": "entry rule matched: ema_fast gt ema_slow, close gt ema_slow, rsi_14 lt 68.0",
+    "signal_price": 258.7799987792969,
+    "signal_date": "2026-12-03T05:00:00",
+    "strategy_name": "ema_cross_rsi_atr_regime",
+    "generated_at": "2026-12-03T21:43:55.400837Z",
+    "broker_order_id": null
+  }
+]
