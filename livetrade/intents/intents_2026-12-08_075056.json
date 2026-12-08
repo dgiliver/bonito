@@ -1,0 +1,26 @@
+[
+  {
+    "symbol": "AMZN",
+    "side": "sell",
+    "dollar_amount": null,
+    "quantity": 1.6434809568212472,
+    "reason": "exit rule matched",
+    "signal_price": 255.25999450683594,
+    "signal_date": "2026-12-07T05:00:00",
+    "strategy_name": "ema_cross_rsi_atr_regime",
+    "generated_at": "2026-12-08T07:50:56.113491Z",
+    "broker_order_id": null
+  },
+  {
+    "symbol": "RBLX",
+    "side": "sell",
+    "dollar_amount": null,
+    "quantity": 7.50502752348892,
+    "reason": "take profit triggered",
+    "signal_price": 64.5,
+    "signal_date": "2026-12-07T05:00:00",
+    "strategy_name": "ema_cross_rsi_atr_regime",
+    "generated_at": "2026-12-08T07:50:56.137674Z",
+    "broker_order_id": null
+  }
+]
