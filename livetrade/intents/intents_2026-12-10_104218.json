@@ -1,0 +1,14 @@
+[
+  {
+    "symbol": "BE",
+    "side": "sell",
+    "dollar_amount": null,
+    "quantity": 1.8720838705500122,
+    "reason": "exit rule matched",
+    "signal_price": 193.58999633789062,
+    "signal_date": "2026-12-09T05:00:00",
+    "strategy_name": "ema_cross_rsi_atr_regime",
+    "generated_at": "2026-12-10T10:42:18.713092Z",
+    "broker_order_id": null
+  }
+]
