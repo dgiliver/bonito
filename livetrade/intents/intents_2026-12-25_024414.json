@@ -1,0 +1,38 @@
+[
+  {
+    "symbol": "AMD",
+    "side": "sell",
+    "dollar_amount": null,
+    "quantity": 0.8593782129448806,
+    "reason": "kill switch: drawdown 25.4% >= 25% cap (equity $3335.70, peak $4468.86)",
+    "signal_price": 481.1000061035156,
+    "signal_date": "2026-12-25T02:44:14.798152",
+    "strategy_name": "ema_cross_rsi_atr_regime",
+    "generated_at": "2026-12-25T02:44:14.817338Z",
+    "broker_order_id": null
+  },
+  {
+    "symbol": "ARM",
+    "side": "sell",
+    "dollar_amount": null,
+    "quantity": 2.2393522634834757,
+    "reason": "kill switch: drawdown 25.4% >= 25% cap (equity $3335.70, peak $4468.86)",
+    "signal_price": 184.7899932861328,
+    "signal_date": "2026-12-25T02:44:14.798152",
+    "strategy_name": "ema_cross_rsi_atr_regime",
+    "generated_at": "2026-12-25T02:44:14.817347Z",
+    "broker_order_id": null
+  },
+  {
+    "symbol": "MU",
+    "side": "sell",
+    "dollar_amount": null,
+    "quantity": 0.5434937474253033,
+    "reason": "kill switch: drawdown 25.4% >= 25% cap (equity $3335.70, peak $4468.86)",
+    "signal_price": 760.1900024414062,
+    "signal_date": "2026-12-25T02:44:14.798152",
+    "strategy_name": "ema_cross_rsi_atr_regime",
+    "generated_at": "2026-12-25T02:44:14.817350Z",
+    "broker_order_id": null
+  }
+]
